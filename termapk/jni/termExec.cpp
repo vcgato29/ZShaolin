@@ -1,3 +1,4 @@
+#include <string.h>
 /*
  * Copyright (C) 2008 The Android Open Source Project
  *
